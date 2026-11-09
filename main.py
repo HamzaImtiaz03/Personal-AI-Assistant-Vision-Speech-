@@ -4,6 +4,11 @@ from speech_to_text import record_audio, transcribe_with_groq
 from ai_agent import ask_agent
 from text_to_speech import text_to_speech_with_elevenlabs, text_to_speech_with_gtts
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
 audio_filepath = "audio_question.mp3"
 
